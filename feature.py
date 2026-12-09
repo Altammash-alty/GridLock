@@ -1,3 +1,5 @@
+"""Module `feature` providing: engineer_features, oof_encode, full_pipeline."""
+
 def engineer_features(df: pd.DataFrame) -> pd.DataFrame:
     result = df.copy()
 
@@ -228,5 +230,3 @@ def full_pipeline(train_df, test_df):
         test_df[col]  = test_df[col].fillna(test_df['geohash_enc'])
 
     return train_df, test_df
-
-

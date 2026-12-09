@@ -1,4 +1,6 @@
 
+"""Module `hyperparametertuning` providing: xgb_objective, lgb_objective, cat_objective."""
+
 print("\n" + "="*60)
 print("  SECTION 4 — HYPERPARAMETER TUNING")
 print("="*60)
